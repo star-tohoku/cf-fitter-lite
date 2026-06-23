@@ -1,0 +1,31 @@
+# C++ binaries (Makefile targets)
+/debug
+/debug2
+/validate
+/make_cf
+*.o
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated data & plots
+cf_phip.csv
+cf_phialpha.csv
+cf_phip.png
+cf_phip.pdf
+cf_phialpha.png
+cf_phialpha.pdf
+wavefunctions.pdf
+cf_fit.pdf
+*.root
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Editor / OS
+*~
+.DS_Store
